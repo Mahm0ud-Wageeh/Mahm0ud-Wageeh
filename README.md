@@ -2,7 +2,7 @@
 
 ## About
 
-I'm a computer science student in Egypt. I build tools for AI agents and web apps that work in Arabic and English.
+I'm Mahmoud, a full-stack developer and computer science student in Egypt. I build bilingual web applications and tools for AI agents, from network design to developer workflows.
 
 ## Selected projects
 
@@ -12,15 +12,15 @@ I'm a computer science student in Egypt. I build tools for AI agents and web app
   <a href="https://github.com/Mahm0ud-Wageeh/NTI_Graduation_Project"><img width="32%" src="./assets/ironpulse.svg" alt="IronPulse — gym bookings"></a>
 </p>
 
-**[Apex Token Shield](https://github.com/Mahm0ud-Wageeh/apex-token-shield)** is a local CLI and MCP server that pulls relevant code and test failures into an agent's context.
+**[Apex Token Shield](https://github.com/Mahm0ud-Wageeh/apex-token-shield)** is a local CLI and MCP server that pulls relevant code and test failures into an agent's context. (JavaScript, Node.js, MCP)
 
-**[Topova AI](https://github.com/Mahm0ud-Wageeh/Topova-AI)** lets you sketch a network, simulate traffic, and review AI suggestions before applying them.
+**[Topova AI](https://github.com/Mahm0ud-Wageeh/Topova-AI)** lets you sketch a network, simulate traffic, and review AI suggestions before applying them. (TypeScript, React, Express)
 
-**[IronPulse](https://github.com/Mahm0ud-Wageeh/NTI_Graduation_Project)** handles gym memberships, class schedules, and bookings in Laravel.
+**[IronPulse](https://github.com/Mahm0ud-Wageeh/NTI_Graduation_Project)** handles gym memberships, class schedules, and bookings in Laravel. (PHP, Laravel, Blade)
 
 ## Tech stack
 
-I work mostly with **TypeScript**, **React**, **Node.js**, **PHP**, and **Laravel**.
+**Languages:** TypeScript, JavaScript, PHP<br>**Web:** React, Node.js, Express, Laravel<br>**AI tooling:** MCP and CLI
 
 ## Connect
 
